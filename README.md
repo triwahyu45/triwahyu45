@@ -20,7 +20,7 @@
 
   <p>
     <a href="https://triwahyu45.github.io/Portofolio/"><img src="https://img.shields.io/badge/3D_Portfolio-111827?style=flat-square&logo=threedotjs&logoColor=00E5C3" alt="3D Portfolio" /></a>
-    <a href="https://triwahyu45.github.io/ARSENAL/"><img src="https://img.shields.io/badge/ARSENAL_Hub-111827?style=flat-square&logo=sparkles&logoColor=38BDF8" alt="ARSENAL Launcher" /></a>
+    <a href="https://triwahyu45.github.io/ARSENAL/"><img src="https://img.shields.io/badge/ARSENAL_Hub-111827?style=flat-square&logo=githubactions&logoColor=38BDF8" alt="ARSENAL Launcher" /></a>
     <a href="https://abhinaya-uny.github.io/AbhinayaUNY_Web/"><img src="https://img.shields.io/badge/Abhinaya_UNY-111827?style=flat-square&logo=probot&logoColor=10B981" alt="Abhinaya UNY" /></a>
     <a href="https://www.linkedin.com/in/tri-wahyu-handoyo-a5a40026a/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
     <a href="https://instagram.com/triwahyu45"><img src="https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=E2E8F0" alt="Instagram" /></a>
@@ -67,14 +67,14 @@
     <td width="50%" valign="top">
       <a href="https://github.com/triwahyu45/ARSENAL"><b>⚡ ARSENAL — AI Agent Skills Hub</b></a><br />
       <sub>23 standalone MIT skills + interactive web launcher for Antigravity, Claude Code, Codex &amp; OpenCode covering robotics, 3D/CAD, video, audio, security, and Windows ops.</sub><br /><br />
-      <a href="https://triwahyu45.github.io/ARSENAL/"><img src="https://img.shields.io/badge/Live_Launcher-00E5C3?style=flat-square&logoColor=090D16" alt="Live" /></a>
+      <a href="https://triwahyu45.github.io/ARSENAL/"><img src="https://img.shields.io/badge/Live_Launcher-0D9488?style=flat-square&logo=githubactions&logoColor=FFFFFF" alt="Live" /></a>
       <img src="https://img.shields.io/github/stars/triwahyu45/ARSENAL?style=flat-square&color=111827&labelColor=1E293B" alt="Stars" />
       <img src="https://img.shields.io/badge/23_Skills-1E293B?style=flat-square" alt="23 Skills" />
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/triwahyu45/ESP32-OLED-Video-Converter"><b>📺 ESP32 OLED Video Converter</b></a><br />
       <sub>Most-starred community tool — converts video in-browser to monochrome C++ <code>PROGMEM</code> byte arrays for SSD1306/SH1106 OLEDs with Bayer 8×8 dithering.</sub><br /><br />
-      <a href="https://triwahyu45.github.io/ESP32-OLED-Video-Converter/"><img src="https://img.shields.io/badge/Open_Tool-00E5C3?style=flat-square" alt="Live" /></a>
+      <a href="https://triwahyu45.github.io/ESP32-OLED-Video-Converter/"><img src="https://img.shields.io/badge/Open_Tool-0D9488?style=flat-square&logo=espressif&logoColor=FFFFFF" alt="Live" /></a>
       <img src="https://img.shields.io/github/stars/triwahyu45/ESP32-OLED-Video-Converter?style=flat-square&color=111827&labelColor=1E293B" alt="Stars" />
       <a href="https://github.com/triwahyu45/Oled_Animation_Let-Down-RadioHead"><img src="https://img.shields.io/github/stars/triwahyu45/Oled_Animation_Let-Down-RadioHead?style=flat-square&label=Let_Down_OLED&color=111827&labelColor=1E293B" alt="OLED Demo Stars" /></a>
     </td>
@@ -222,7 +222,7 @@
 <div align="center">
 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js,react,nextjs,html,css,arduino,raspberrypi,opencv,pytorch,linux,git,vscode&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,js,react,nextjs,html,css,arduino,raspberrypi,opencv,pytorch,linux,git,vscode&perline=16&theme=dark" alt="Tech Stack" />
   </a>
 
   <br /><br />
