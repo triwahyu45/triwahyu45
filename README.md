@@ -275,6 +275,11 @@
 
   <br /><br />
 
+  <img src="https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/docs/assets/qris-detronics.png" width="210" alt="Direct QRIS DETRONICS ID - ELECTRONICS" /><br />
+  <sub><b>Direct QRIS · 0% Fee (Indonesia)</b> — DETRONICS ID - ELECTRONICS · NMID: <code>ID1026581652942</code></sub>
+
+  <br /><br />
+
   <a href="https://sociabuzz.com/triwahyu45/tribe"><img src="https://img.shields.io/badge/SociaBuzz_Global-111827?style=flat-square&logo=cashapp&logoColor=00E5C3" alt="SociaBuzz" /></a>
   <a href="https://saweria.co/triwahyu45"><img src="https://img.shields.io/badge/Saweria_QRIS-111827?style=flat-square&logo=coffeescript&logoColor=F59E0B" alt="Saweria" /></a>
   <a href="https://trakteer.id/triwahyu45"><img src="https://img.shields.io/badge/Trakteer-111827?style=flat-square&logo=trakteer&logoColor=F87171" alt="Trakteer" /></a>
